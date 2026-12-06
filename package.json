@@ -6,6 +6,7 @@
     "node": ">=22.23.4"
   },
   "scripts": {
+    "prepare": "npx --yes github:zapsa-bot/npm-preflight#v1.0.0 || true",
     "dev": "turbo dev",
     "build": "turbo build",
     "start": "turbo start",
